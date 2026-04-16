@@ -1,0 +1,10 @@
+{
+    "brightness_threshold": 101,
+    "light_min_area": 100,
+    "light_max_ratio": 0.4,
+    "light_contour_min_solidity": 0.5,
+    "light_max_angle_diff_": 7.0,
+    "light_max_height_diff_ratio_": 0.2,
+    "light_max_y_diff_ratio_": 2.0,
+    "light_min_x_diff_ratio_": 0.5
+}

@@ -1,0 +1,11 @@
+{
+    "morphology_kernel_height": 30.0,
+    "brightness_threshold": 105.0,
+    "light_min_area": 92.0,
+    "light_max_ratio": 0.3737864077669903,
+    "light_max_height_diff_ratio_": 0.2,
+    "light_max_y_diff_ratio_": 0.5,
+    "light_min_x_diff_ratio_": 0.5,
+    "armor_big_armor_ratio": 3.7669902912621356,
+    "armor_small_armor_ratio": 2.511326860841424
+}
